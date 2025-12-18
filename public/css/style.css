@@ -1,0 +1,12 @@
+#loading {
+    position: fixed; /* Menggunakan fixed agar tetap di tengah saat scroll */
+    top: 0; /* Posisi dari atas */
+    left: 0; /* Posisi dari kiri */
+    width: 100%; /* Lebar penuh */
+    height: 100%; /* Tinggi penuh */
+    background-color: rgba(0, 0, 0, 0.5); /* Latar belakang semi-transparan */
+    display: flex; /* Menggunakan flexbox */
+    justify-content: center; /* Mengatur konten secara horizontal di tengah */
+    align-items: center; /* Mengatur konten secara vertikal di tengah */
+    z-index: 9999;
+}
